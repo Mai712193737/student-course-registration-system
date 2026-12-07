@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SCRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/shared.css">
+  <link rel="stylesheet" href="manage-enrollments.css">
+</head>
+<body>
+  <div id="strap"></div>
+
+  <main class="page">
+    <h1 data-i18n="p_enrollments"></h1>
+    <p class="sub" data-i18n="sub"></p>
+    <h2 data-i18n="h_add"></h2>
+    <div class="inline-form">
+      <select id="addStudent"></select>
+      <select id="addCourse"></select>
+      <button class="btn btn-primary" id="addBtn" data-i18n="register"></button>
+    </div>
+    <h2 data-i18n="h_cap"></h2>
+    <div class="inline-form">
+      <select id="capCourse"></select>
+      <input type="number" id="capVal" min="1" step="1">
+      <button class="btn btn-primary" id="capBtn" data-i18n="cap_btn"></button>
+    </div>
+    <h2 data-i18n="h_all"></h2>
+    <div class="toolbar"><select id="statusFilter"></select></div>
+    <div id="list"></div>
+  </main>
+
+  <div id="foot"></div>
+
+  <script src="../shared/config.js"></script>
+  <script src="../shared/data.js"></script>
+  <script src="../shared/ui.js"></script>
+  <script src="manage-enrollments.js"></script>
+</body>
+</html>

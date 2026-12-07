@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SCRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/shared.css">
+  <link rel="stylesheet" href="course-form.css">
+</head>
+<body>
+  <div id="strap"></div>
+
+  <main class="page">
+    <a class="back" href="../manage-courses/manage-courses.html" data-i18n="back_manage"></a>
+    <h1 id="title"></h1>
+    <div class="empty" id="nf" hidden></div>
+    <form id="form" class="card" novalidate>
+      <div class="form-grid">
+        <div><label class="f" for="codeShow" data-i18n="f_code"></label><input type="text" id="codeShow" disabled></div>
+        <div><label class="f" for="name" data-i18n="f_name"></label><input type="text" id="name"></div>
+        <div class="full"><label class="f" for="description" data-i18n="f_desc"></label><textarea id="description"></textarea></div>
+        <div><label class="f" for="credits" data-i18n="f_credits"></label><input type="number" id="credits" min="1" step="1" value="3"></div>
+        <div><label class="f" for="capacity" data-i18n="f_capacity"></label><input type="number" id="capacity" min="1" step="1"></div>
+        <div><label class="f" for="instructor" data-i18n="f_instructor"></label><input type="text" id="instructor"></div>
+        <div><label class="f" for="location" data-i18n="f_location"></label><input type="text" id="location"></div>
+        <div class="full"><label class="f" for="department" data-i18n="f_dept"></label><select id="department"></select></div>
+      </div>
+      <h2 data-i18n="slots"></h2>
+      <div id="slots"></div>
+      <button type="button" class="btn btn-ghost btn-sm" id="addSlot" data-i18n="add_slot"></button>
+      <p class="muted" data-i18n="egypt"></p>
+      <p class="err" id="err" role="alert"></p>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary" data-i18n="save"></button>
+        <a class="btn btn-ghost" href="../manage-courses/manage-courses.html" data-i18n="cancel"></a>
+      </div>
+    </form>
+  </main>
+
+  <div id="foot"></div>
+
+  <script src="../shared/config.js"></script>
+  <script src="../shared/data.js"></script>
+  <script src="../shared/ui.js"></script>
+  <script src="course-form.js"></script>
+</body>
+</html>

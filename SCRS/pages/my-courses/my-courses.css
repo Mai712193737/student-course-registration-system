@@ -1,0 +1,5 @@
+/* My courses page */
+.empty a { display: inline-block; margin-top: 8px; font-weight: 600; }
+td a { text-decoration: none; color: var(--text); }
+td a:hover strong { text-decoration: underline; }
+td strong { color: var(--maroon); }

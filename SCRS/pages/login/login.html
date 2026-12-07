@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n-title="signIn">Sign in</title>
+    <link href="../shared/login.css" rel="stylesheet">
+    <script src="../shared/login-ui.js"></script>
+</head>
+
+<body>
+    <div class="shell">
+        <aside class="brand-panel">
+            <div class="brand-badge">SCRS</div>
+            <p class="brand-title" data-i18n="portalTitle">Student Course Registration Portal</p>
+            <ul class="brand-list">
+                <li data-i18n="b1">Browse available courses and details</li>
+                <li data-i18n="b2">Register or drop courses with a capacity check</li>
+                <li data-i18n="b3">View your weekly schedule in one place</li>
+            </ul>
+        </aside>
+
+        <main class="panel">
+            <div class="form-area">
+                <div class="icon-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V17c3 2.6 9 2.6 12 0v-4.5"/><path d="M22 10v6"/></svg></div>
+                <h1 data-i18n="signInAs">Sign in as</h1>
+
+                <form onsubmit="return loginWithRole()">
+                    <div class="role-toggle">
+                        <input type="radio" name="role" id="roleStudent" value="student" checked>
+                        <label for="roleStudent" data-i18n="student">Student</label>
+                        <input type="radio" name="role" id="roleAdmin" value="admin">
+                        <label for="roleAdmin" data-i18n="admin">Administrator</label>
+                    </div>
+
+                    <div class="field">
+                        <label for="identifier" data-i18n="idLabel">Student ID or username</label>
+                        <input type="text" id="identifier" data-i18n-ph="idPh" placeholder="Student ID or username" autocomplete="username" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="password" data-i18n="pwLabel">Password</label>
+                        <div class="password-wrap">
+                            <input type="password" id="password" placeholder="" required>
+                            <button type="button" class="show-btn" data-target="password" data-i18n="show">Show</button>
+                        </div>
+                    </div>
+
+                    <div class="row-between">
+                        <label class="remember"><input type="checkbox" id="remember"><span data-i18n="remember">Remember me</span></label>
+                        <a href="../forget-password/forget-password.html" data-i18n="lost">Lost access?</a>
+                    </div>
+
+                    <button type="submit" id="button" class="btn" data-i18n="signIn">Sign in</button>
+
+                    <p id="loginError" class="error"></p>
+                </form>
+
+                <p class="switch-link"><span data-i18n="newHere">New student?</span><a href="../sign-up/sign-up.html" data-i18n="createLink">Create an account</a></p>
+                <p class="note" data-i18n="proto">Prototype only: no real authentication or server is used.</p>
+            </div>
+            <div class="panel-footer">
+                <label class="theme-switch"><span data-i18n="dark">Dark mode</span><input type="checkbox" id="themeToggle"><span class="track"></span></label>
+                <button type="button" class="lang-btn" id="langBtn">العربية</button>
+            </div>
+        </main>
+    </div>
+    <script src="../shared/login.js"></script>
+</body>
+</html>
