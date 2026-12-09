@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SCRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/shared.css">
+  <link rel="stylesheet" href="admin-home.css">
+</head>
+<body>
+  <div id="strap"></div>
+
+  <main class="page">
+    <h1 data-i18n="hello"></h1>
+    <p class="sub" data-i18n="sub"></p>
+    <div class="cards" id="stats"></div>
+    <h2 data-i18n="quick"></h2>
+    <div class="cards links">
+      <a class="card" href="../manage-courses/manage-courses.html"><h3 data-i18n="q_courses"></h3><p data-i18n="q_courses_d"></p></a>
+      <a class="card" href="../student-records/student-records.html"><h3 data-i18n="q_students"></h3><p data-i18n="q_students_d"></p></a>
+      <a class="card" href="../course-enrollment/course-enrollment.html"><h3 data-i18n="q_enroll"></h3><p data-i18n="q_enroll_d"></p></a>
+      <a class="card" href="../departments/departments.html"><h3 data-i18n="q_depts"></h3><p data-i18n="q_depts_d"></p></a>
+      <a class="card" href="../manage-enrollments/manage-enrollments.html"><h3 data-i18n="q_enrollments"></h3><p data-i18n="q_enrollments_d"></p></a>
+      <a class="card" href="../weekly-schedule/weekly-schedule.html"><h3 data-i18n="q_sched"></h3><p data-i18n="q_sched_d"></p></a>
+    </div>
+  </main>
+
+  <div id="foot"></div>
+
+  <script src="../shared/config.js"></script>
+  <script src="../shared/data.js"></script>
+  <script src="../shared/ui.js"></script>
+  <script src="admin-home.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+/* Course enrollment page */
+#courseSel { min-width: 260px; max-width: 100%; margin-bottom: 8px; }
+.stats-row { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 600px) { .stats-row { grid-template-columns: 1fr; } }

@@ -1,0 +1,14 @@
+/* Weekly schedule page */
+.week { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-bottom: 14px; }
+.day { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 12px; min-height: 120px; }
+.day h3 { margin: 0 0 10px; font-size: .95rem; color: var(--maroon); }
+.slot { border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; font-size: .85rem; border-inline-start: 4px solid var(--maroon); }
+.slot .muted { font-size: .78rem; }
+.c0 { background: color-mix(in srgb, #6b2346 14%, transparent); border-color: #8a3a5f; }
+.c1 { background: color-mix(in srgb, #245fa8 14%, transparent); border-color: #245fa8; }
+.c2 { background: color-mix(in srgb, #1f7a46 14%, transparent); border-color: #1f7a46; }
+.c3 { background: color-mix(in srgb, #9a6700 16%, transparent); border-color: #c58b00; }
+.free { color: var(--muted); font-size: .82rem; }
+#msg a { display: inline-block; margin-top: 8px; font-weight: 600; }
+@media (max-width: 900px) { .week { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .week { grid-template-columns: 1fr; } }

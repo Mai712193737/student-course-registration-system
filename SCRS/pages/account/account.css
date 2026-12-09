@@ -1,0 +1,4 @@
+/* Account page */
+.danger { margin-top: 24px; border-color: color-mix(in srgb, var(--bad) 50%, var(--line)); }
+.danger h2 { margin-top: 0; color: var(--bad); }
+.danger p { margin: 0 0 14px; }

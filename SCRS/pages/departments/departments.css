@@ -1,0 +1,4 @@
+/* Departments page */
+.dept-form { display: grid; grid-template-columns: 2fr 1fr auto auto; gap: 10px; align-items: end; margin-bottom: 8px; }
+.dept-form input { width: 100%; }
+@media (max-width: 700px) { .dept-form { grid-template-columns: 1fr 1fr; } .dept-form input:first-of-type { grid-column: 1 / -1; } }
